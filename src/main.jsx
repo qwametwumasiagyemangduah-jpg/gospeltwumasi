@@ -140,14 +140,16 @@ function Education() {
 
 function Skills() {
   const areas = [
-    ['Website projects','Planning website pages, organising content and helping shape the structure of websites.'],
-    ['Front-end development','Experience working on the visible parts of websites, including page layouts and responsive presentation.'],
-    ['Digital project work','Taking a project from an idea to a published website, working with GitHub and Vercel along the way.'],
-    ['Research and teamwork','Taking part in collaborative research through the Sankofa STEM Fellowship and working as part of a team.']
+    ['HTML & CSS','Used to structure web pages and build their layouts and visual presentation.'],
+    ['JavaScript','Working with JavaScript to add behaviour and interactivity to websites.'],
+    ['React','Used with Vite to build the pages and components of my personal and project websites.'],
+    ['GitHub & Vercel','Used to manage website code, publish projects and deploy updates.'],
+    ['Website design','Planning page layouts, organising content and making websites work across phone and desktop screens.'],
+    ['Research and teamwork','Took part in collaborative research through the Sankofa STEM Fellowship as a member of Team Alpha.']
   ];
   return <main className="inner-page">
     <PageIntro number="03" label="SKILLS & EXPERIENCE" title={<>Things I've<br/><em>worked on.</em></>} sub="A look at the areas where I have gained practical experience and what I am continuing to learn."/>
-    <section className="content-panel"><div className="skills-grid">{areas.map(([title,desc],i)=><article key={title}><span>0{i+1}</span><h2>{title}</h2><p>{desc}</p></article>)}</div><p className="skills-note">I'm still developing my technical skills through my Computer Science studies and personal projects. I'll add specific programming languages and tools as I gain more experience with them.</p></section>
+    <section className="content-panel"><div className="skills-grid">{areas.map(([title,desc],i)=><article key={title}><span>0{i+1}</span><h2>{title}</h2><p>{desc}</p></article>)}</div><p className="skills-note">These are tools and technologies I have worked with while building websites and learning Computer Science. I am continuing to develop my knowledge and practical experience.</p></section>
   </main>;
 }
 
