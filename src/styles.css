@@ -97,3 +97,27 @@ footer .brand-logo{width:48px;height:42px}
  .project-card h3{font-size:19px}
  .journey-note{padding:58px 7%}
 }
+
+
+/* Education, skills and project case studies */
+.education-list{display:grid;gap:0}
+.education-list>article{display:grid;grid-template-columns:190px 1fr;gap:35px;padding:34px 0;border-bottom:1px solid #e5edf5}
+.education-date{font-size:11px;letter-spacing:1px;font-weight:700;color:#5795cf;padding-top:5px}
+.education-list h2{font:700 clamp(24px,3vw,34px)/1.2 Sora;letter-spacing:-1px;color:#17365e;margin:10px 0}
+.education-list h3{font:600 15px Sora;color:#4b7199;margin:0 0 15px}
+.education-list p:not(.eyebrow){font-size:14px;line-height:1.85;color:#687b92;max-width:680px}
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.skills-grid article{border:1px solid #e4ecf5;padding:28px;background:#fff}
+.skills-grid article>span{font-size:11px;font-weight:700;color:#5795cf}
+.skills-grid h2{font:700 20px Sora;letter-spacing:-.5px;margin:20px 0 10px}
+.skills-grid p,.skills-note{font-size:13px;line-height:1.85;color:#687b92}
+.skills-note{margin-top:30px;padding:20px 22px;background:#f5f9fd;border-left:3px solid #6da9df}
+.case-studies{margin-top:75px;padding-top:55px;border-top:1px solid #e5edf5}
+.case-studies>h2{font:800 clamp(30px,4vw,42px)/1.15 Sora;letter-spacing:-2px;color:#122e52;margin:14px 0 30px}
+.case-studies>h2 em{font-style:normal;color:#4289cc}
+.case-studies article{padding:24px 0;border-bottom:1px solid #e5edf5}
+.case-studies h3{font:700 19px Sora;color:#17365e;margin:0 0 12px}
+.case-studies p{font-size:13px;line-height:1.8;color:#687b92;max-width:780px;margin:8px 0}
+.case-studies p strong{color:#294e77}
+.case-studies a{display:inline-flex;align-items:center;gap:7px;margin-top:10px;color:#347fbe;font-size:12px;font-weight:700}
+@media(max-width:760px){.education-list>article{grid-template-columns:1fr;gap:12px;padding:28px 0}.skills-grid{grid-template-columns:1fr}.case-studies{margin-top:50px;padding-top:40px}}
