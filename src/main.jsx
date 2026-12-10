@@ -46,7 +46,7 @@ const timeline = [
   ['2024–2025', 'Ideal Africa Challenge', "Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage."]
 ];
 
-const nav = [['Home','/'],['About','/about'],['Focus areas','/focus'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
+const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
 const rawPath = window.location.pathname;
 const path = rawPath.length > 1 && rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath;
 
@@ -120,10 +120,34 @@ function About() {
     </section>
     <section className="about-facts">
       <article><span>01 / EDUCATION</span><h3>My studies</h3><p>I am currently studying for a Diploma in Computer Science at Nexford University, with the programme expected to run until June 2027. Before this, I studied General Science at Ejisuman Senior High School.</p></article>
-      <article><span>02 / LEADERSHIP</span><h3>Service and responsibility</h3><p>As SRC President at Ejisuman SHS during 2025–2026, The role involved representing students, helping organise school activities and working with others on issues raised by the student body.</p></article>
+      <article><span>02 / LEADERSHIP</span><h3>Service and responsibility</h3><p>As SRC President at Ejisuman SHS during 2025–2026, I represented students, helped organise school activities and worked with others on issues raised by the student body.</p></article>
       <article><span>03 / BUILDING</span><h3>Technology and research</h3><p>I have built websites and joined a research team through the Sankofa STEM Fellowship.</p></article>
     </section>
     <section className="content-panel about-beliefs"><p className="eyebrow">WHAT MATTERS TO ME</p><h2>Learning. Responsibility.<br/><em>Doing useful work.</em></h2><p>I want to keep learning about science, technology, leadership and public service, and find ways to put that knowledge to use.</p><a className="button primary" href="/projects">Explore my work <ArrowUpRight size={16}/></a></section>
+  </main>;
+}
+
+
+function Education() {
+  return <main className="inner-page">
+    <PageIntro number="02" label="EDUCATION" title={<>Where I'm<br/><em>studying.</em></>} sub="My current studies and the school I attended before university."/>
+    <section className="content-panel"><div className="education-list">
+      <article><span className="education-date">2026 – June 2027</span><div><p className="eyebrow">CURRENT STUDIES</p><h2>Diploma in Computer Science</h2><h3>Nexford University</h3><p>I am currently studying for a Diploma in Computer Science. My programme is expected to run until June 2027.</p></div></article>
+      <article><span className="education-date">PREVIOUS EDUCATION</span><div><p className="eyebrow">SECONDARY SCHOOL</p><h2>General Science</h2><h3>Ejisuman Senior High School</h3><p>This is where I completed my secondary education before moving on to my current studies.</p></div></article>
+    </div></section>
+  </main>;
+}
+
+function Skills() {
+  const areas = [
+    ['Website projects','Planning website pages, organising content and helping shape the structure of websites.'],
+    ['Front-end development','Experience working on the visible parts of websites, including page layouts and responsive presentation.'],
+    ['Digital project work','Taking a project from an idea to a published website, working with GitHub and Vercel along the way.'],
+    ['Research and teamwork','Taking part in collaborative research through the Sankofa STEM Fellowship and working as part of a team.']
+  ];
+  return <main className="inner-page">
+    <PageIntro number="03" label="SKILLS & EXPERIENCE" title={<>Things I've<br/><em>worked on.</em></>} sub="A look at the areas where I have gained practical experience and what I am continuing to learn."/>
+    <section className="content-panel"><div className="skills-grid">{areas.map(([title,desc],i)=><article key={title}><span>0{i+1}</span><h2>{title}</h2><p>{desc}</p></article>)}</div><p className="skills-note">I'm still developing my technical skills through my Computer Science studies and personal projects. I'll add specific programming languages and tools as I gain more experience with them.</p></section>
   </main>;
 }
 
@@ -158,12 +182,12 @@ function Contact() {
 }
 
 function App() {
-  const pages = {"/":Home,"/about":About,"/focus":Focus,"/projects":Projects,"/journey":Journey,"/contact":Contact};
+  const pages = {"/":Home,"/about":About,"/education":Education,"/skills":Skills,"/focus":Focus,"/projects":Projects,"/journey":Journey,"/contact":Contact};
   const Page = pages[path];
   React.useEffect(() => {
-    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/focus':'Focus Areas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/journey':'Journey | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
+    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/education':'Education | Gospel Twumasi Agyemang Duah','/skills':'Skills | Gospel Twumasi Agyemang Duah','/focus':'Focus Areas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/journey':'Journey | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
     document.title = titles[path] || 'Page Not Found | Gospel Twumasi Agyemang Duah';
-    const descriptions = {'/':'Personal website of Gospel Twumasi Agyemang Duah, a Ghanaian student interested in leadership, technology, research and public service.','/about':'Learn about Gospel Twumasi Agyemang Duah, his education, interests and approach to leadership and learning.','/focus':'Explore the interests of Gospel Twumasi Agyemang Duah: leadership, technology, research and public service.','/projects':'Explore digital projects and research experiences by Gospel Twumasi Agyemang Duah.','/journey':'Selected education, leadership, research and collaboration milestones in the journey of Gospel Twumasi Agyemang Duah.','/contact':'Connect with Gospel Twumasi Agyemang Duah through LinkedIn, GitHub and Instagram.'};
+    const descriptions = {'/':'Personal website of Gospel Twumasi Agyemang Duah, a Ghanaian Computer Science student.','/about':'Learn about Gospel Twumasi Agyemang Duah and his background.','/education':'Education history of Gospel Twumasi Agyemang Duah, including Nexford University and Ejisuman SHS.','/skills':'Practical skills and experience in website projects, digital work and research.','/focus':'Explore the interests of Gospel Twumasi Agyemang Duah: leadership, technology, research and public service.','/projects':'Explore digital projects and research experiences by Gospel Twumasi Agyemang Duah.','/journey':'Selected education, leadership, research and collaboration milestones in the journey of Gospel Twumasi Agyemang Duah.','/contact':'Connect with Gospel Twumasi Agyemang Duah through LinkedIn, GitHub and Instagram.'};
     let meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', descriptions[path] || 'Personal website of Gospel Twumasi Agyemang Duah.');
   }, []);
