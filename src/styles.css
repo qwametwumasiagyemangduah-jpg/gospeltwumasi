@@ -288,3 +288,62 @@ footer .brand-logo{width:48px;height:42px}
 @media (prefers-reduced-motion: reduce) {
   .hero, .page-intro { animation: none !important; }
 }
+
+
+/* Continuously drifting photo layer behind the header content */
+@keyframes backgroundDrift {
+  0%   { transform: translate3d(0, 1.5%, 0) scale(1.06); }
+  50%  { transform: translate3d(0, -1.5%, 0) scale(1.09); }
+  100% { transform: translate3d(0, 1.5%, 0) scale(1.06); }
+}
+.hero,
+.page-intro {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #081b35;
+  background-image: none !important;
+  animation: none !important;
+}
+.hero::after,
+.page-intro::after {
+  content: "";
+  position: absolute;
+  inset: -5%;
+  z-index: -1;
+  background-image: url('/IMG-20260821-WA0000.jpg');
+  background-size: cover;
+  background-position: center 38%;
+  background-repeat: no-repeat;
+  transform: scale(1.06);
+  animation: backgroundDrift 18s ease-in-out infinite;
+  will-change: transform;
+  pointer-events: none;
+}
+.hero::before,
+.page-intro::before {
+  z-index: 0;
+  pointer-events: none;
+}
+.hero-copy,
+.hero-foot,
+.page-intro > * {
+  position: relative;
+  z-index: 1;
+}
+.page-intro.photo-award::after {
+  background-image: url('/IMG-20260821-WA0001.jpg');
+}
+.page-intro.photo-lab-team::after {
+  background-image: url('/IMG-20260821-WA0006.jpg');
+}
+.page-intro.photo-lab-work::after {
+  background-image: url('/IMG-20260819-WA0001.jpg');
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero::after,
+  .page-intro::after {
+    animation: none !important;
+    transform: scale(1.06);
+  }
+}
