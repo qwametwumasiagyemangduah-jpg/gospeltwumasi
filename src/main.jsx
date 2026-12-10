@@ -70,8 +70,8 @@ function Footer() {
   </footer>;
 }
 
-function PageIntro({number,label,title,sub}) {
-  return <section className="page-intro"><p className="eyebrow">{number} / {label}</p><h1>{title}</h1><p>{sub}</p></section>;
+function PageIntro({number,label,title,sub,photo}) {
+  return <section className={photo ? `page-intro ${photo}` : 'page-intro'}><p className="eyebrow">{number} / {label}</p><h1>{title}</h1><p>{sub}</p></section>;
 }
 
 function Home() {
@@ -155,12 +155,12 @@ function Skills() {
 
 function Focus() {
   const items = [[Users,'Leadership','Student leadership, administration and community engagement.'],[Code2,'Technology','Building useful digital experiences and exploring how technology can solve problems.'],[Lightbulb,'Research & ideas','Science, research and learning how to assess evidence.'],[BookOpen,'Public service','An interest in how public institutions work and how decisions affect people.']];
-  return <main className="inner-page"><PageIntro number="02" label="FOCUS AREAS" title={<>What I'm<br/><em>interested in.</em></>} sub="The areas I spend time learning about and working in."/><section className="content-panel"><div className="focus-grid">{items.map(([Icon,title,desc])=><article key={title}><Icon/><h3>{title}</h3><p>{desc}</p></article>)}</div></section><section className="content-panel soft"><p className="eyebrow">AN OPEN JOURNEY</p><h2>Learning across<br/><em>disciplines.</em></h2><p>I am interested in how these areas overlap and how the skills I gain in one can help me in another.</p></section></main>;
+  return <main className="inner-page"><PageIntro number="02" label="FOCUS AREAS" photo="photo-lab-team" title={<>What I'm<br/><em>interested in.</em></>} sub="The areas I spend time learning about and working in."/><section className="content-panel"><div className="focus-grid">{items.map(([Icon,title,desc])=><article key={title}><Icon/><h3>{title}</h3><p>{desc}</p></article>)}</div></section><section className="content-panel soft"><p className="eyebrow">AN OPEN JOURNEY</p><h2>Learning across<br/><em>disciplines.</em></h2><p>I am interested in how these areas overlap and how the skills I gain in one can help me in another.</p></section></main>;
 }
 
 function Projects() {
   return <main className="inner-page">
-    <PageIntro number="03" label="PROJECTS & EXPERIENCE" title={<>Projects and<br/><em>research.</em></>} sub="Some websites I have worked on and a research programme I took part in."/>
+    <PageIntro number="03" label="PROJECTS & EXPERIENCE" photo="photo-award" title={<>Projects and<br/><em>research.</em></>} sub="Some websites I have worked on and a research programme I took part in."/>
     <section className="content-panel"><div className="project-list">{projects.map(p=><article className="project project-card" key={p.title}>
       <span className="project-no">{p.number}</span>
       <div><small>{p.type}</small><h3>{p.title}</h3><p>{p.text}</p><p className="project-contribution"><strong>Contribution:</strong> {p.contribution}</p>{p.url ? <a className="project-link" href={p.url} target="_blank" rel="noreferrer">{p.linkLabel} <ArrowUpRight size={15}/></a> : <span className="project-status">Collaborative research experience</span>}</div>
@@ -176,7 +176,7 @@ function Projects() {
 }
 
 function Journey() {
-  return <main className="inner-page"><PageIntro number="04" label="THE JOURNEY" title={<>Education and<br/><em>experience.</em></>} sub="A few of the programmes and roles I have been part of."/>
+  return <main className="inner-page"><PageIntro number="04" label="THE JOURNEY" photo="photo-lab-work" title={<>Education and<br/><em>experience.</em></>} sub="A few of the programmes and roles I have been part of."/>
     <section className="content-panel"><div className="timeline">{timeline.map(([year,title,desc])=><article key={title}><span>{year}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div></section>
     <section className="journey-note"><div><p className="eyebrow">WHAT'S NEXT</p><h2>More to learn.<br/><em>More to do.</em></h2></div><p>I plan to keep studying, improving my skills and taking part in projects that challenge me.</p></section>
   </main>;
