@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://gospeltwumasi.com/sitemap.xml
+
+Sitemap: https://gospeltwumasi-qwametwumasiagyemangduah-2740.vercel.app/sitemap.xml
