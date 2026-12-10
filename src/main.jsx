@@ -162,7 +162,14 @@ function Projects() {
     <section className="content-panel"><div className="project-list">{projects.map(p=><article className="project project-card" key={p.title}>
       <span className="project-no">{p.number}</span>
       <div><small>{p.type}</small><h3>{p.title}</h3><p>{p.text}</p><p className="project-contribution"><strong>Contribution:</strong> {p.contribution}</p>{p.url ? <a className="project-link" href={p.url} target="_blank" rel="noreferrer">{p.linkLabel} <ArrowUpRight size={15}/></a> : <span className="project-status">Collaborative research experience</span>}</div>
-    </article>)}</div></section>
+    </article>)}</div>
+      <div className="case-studies">
+        <p className="eyebrow">A CLOSER LOOK</p><h2>What went into<br/><em>these projects.</em></h2>
+        <article><h3>Ministry Digital Platform</h3><p><strong>Purpose:</strong> Bring ministry information, announcements and activities together online.</p><p><strong>My contribution:</strong> Website design, content structure and front-end development for the ministry platform within Youth Parliament Ghana.</p><a href="https://mocypg.vercel.app/" target="_blank" rel="noreferrer">View website <ArrowUpRight size={15}/></a></article>
+        <article><h3>JulietWrites</h3><p><strong>Purpose:</strong> Give a faith-based poetry project a dedicated place where readers can explore and share poems.</p><p><strong>My contribution:</strong> Website design, page structure and front-end development.</p><a href="https://julietwrites.vercel.app/" target="_blank" rel="noreferrer">View website <ArrowUpRight size={15}/></a></article>
+        <article><h3>Sankofa STEM Fellowship</h3><p><strong>Focus:</strong> Research into bacteria found in the midgut of mosquitoes.</p><p><strong>My contribution:</strong> Participated as a member of Team Alpha.</p></article>
+      </div>
+    </section>
   </main>;
 }
 
