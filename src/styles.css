@@ -156,3 +156,33 @@ footer .brand-logo{width:48px;height:42px}
   .hero .intro{font-size:14px}
   .hero-foot{left:7%;right:7%;color:#e0e8f2}
 }
+
+
+/* Shared photographic page headers */
+.page-intro{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background-image:linear-gradient(90deg,rgba(5,16,35,.86),rgba(5,16,35,.64)),url('/IMG-20260821-WA0000.jpg');
+  background-size:cover;
+  background-position:center 38%;
+  border-bottom:0;
+}
+.page-intro::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(0deg,rgba(5,16,35,.24),transparent 55%);
+}
+.page-intro>*{position:relative}
+.page-intro .eyebrow{color:#b8d9f7}
+.page-intro h1{color:#fff}
+.page-intro h1 em{color:#a9d4ff}
+.page-intro>p:last-child{color:#e4edf7}
+@media(max-width:760px){
+  .page-intro{
+    background-image:linear-gradient(180deg,rgba(5,16,35,.78),rgba(5,16,35,.62)),url('/IMG-20260821-WA0000.jpg');
+    background-position:center 35%;
+  }
+}
