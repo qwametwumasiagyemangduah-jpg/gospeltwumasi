@@ -236,3 +236,31 @@ footer .brand-logo{width:48px;height:42px}
     justify-content:center;
   }
 }
+
+
+/* Gentle upward entrance for hero and page-header text */
+@keyframes floatUpIntoView {
+  from { opacity: 0; transform: translateY(34px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-copy > *,
+.page-intro > * {
+  animation: floatUpIntoView 850ms cubic-bezier(.2,.7,.2,1) both;
+}
+.hero-copy > *:nth-child(1),
+.page-intro > *:nth-child(1) { animation-delay: 100ms; }
+.hero-copy > *:nth-child(2),
+.page-intro > *:nth-child(2) { animation-delay: 220ms; }
+.hero-copy > *:nth-child(3),
+.page-intro > *:nth-child(3) { animation-delay: 340ms; }
+.hero-copy > *:nth-child(4),
+.page-intro > *:nth-child(4) { animation-delay: 460ms; }
+.hero-copy > *:nth-child(5),
+.page-intro > *:nth-child(5) { animation-delay: 580ms; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy > *, .page-intro > * {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+}
