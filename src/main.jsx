@@ -42,7 +42,7 @@ const timeline = [
   ['2026', 'Sankofa STEM Fellowship', 'Joined Team Alpha to study bacteria found in the midgut of mosquitoes.'],
   ['2026', 'Leadership Dairy Training Program', 'Participated in a leadership programme organised by Youth Arise.'],
   ['2025–2026', 'SRC President · Ejisuman SHS', 'Served as SRC President, representing students and helping organise school activities.'],
-  ['2024–2025', 'Ideal Africa Challenge', 'Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage.']
+  ['2024–2025', 'Ideal Africa Challenge', "Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage."]
 ];
 
 const nav = [['Home','/'],['About','/about'],['Focus areas','/focus'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
