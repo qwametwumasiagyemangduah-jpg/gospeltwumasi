@@ -264,3 +264,27 @@ footer .brand-logo{width:48px;height:42px}
     transform: none;
   }
 }
+
+
+/* Background photographs gently rise into place with the header text */
+@keyframes photoFloatUp {
+  from { background-position: center 58%; }
+  to { background-position: center 38%; }
+}
+.hero,
+.page-intro {
+  animation: photoFloatUp 1500ms cubic-bezier(.2,.7,.2,1) both;
+}
+@media(max-width:760px){
+  .hero,
+  .page-intro {
+    animation-name: photoFloatUpMobile;
+  }
+  @keyframes photoFloatUpMobile {
+    from { background-position: center 55%; }
+    to { background-position: center 35%; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero, .page-intro { animation: none !important; }
+}
