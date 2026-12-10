@@ -121,3 +121,38 @@ footer .brand-logo{width:48px;height:42px}
 .case-studies p strong{color:#294e77}
 .case-studies a{display:inline-flex;align-items:center;gap:7px;margin-top:10px;color:#347fbe;font-size:12px;font-weight:700}
 @media(max-width:760px){.education-list>article{grid-template-columns:1fr;gap:12px;padding:28px 0}.skills-grid{grid-template-columns:1fr}.case-studies{margin-top:50px;padding-top:40px}}
+
+
+/* Full-photo homepage hero */
+.hero{
+  min-height: min(820px, calc(100svh - 82px));
+  padding: 105px 10% 80px;
+  display:flex;
+  align-items:center;
+  background-image: linear-gradient(90deg, rgba(5,16,35,.82) 0%, rgba(5,16,35,.58) 52%, rgba(5,16,35,.24) 100%), url('/IMG-20260821-WA0000.jpg');
+  background-size:cover;
+  background-position:center 38%;
+  background-repeat:no-repeat;
+}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,16,35,.45),transparent 35%);pointer-events:none}
+.hero-copy{position:relative;z-index:1;max-width:690px}
+.hero .eyebrow{color:#d8e8f8}
+.hero h1{color:#fff}
+.hero h1 em{color:#a9d4ff}
+.hero .lead{color:#d8eaff}
+.hero .intro{color:#edf3fa;max-width:590px}
+.hero .text-link{color:#fff}
+.hero .hero-art{display:none}
+.hero-foot{z-index:1;color:#e0e8f2}
+.hero .button.primary{background:#fff;color:#102d52}
+@media(max-width:760px){
+  .hero{
+    min-height:calc(100svh - 70px);
+    padding:76px 7% 82px;
+    background-image:linear-gradient(180deg,rgba(5,16,35,.72),rgba(5,16,35,.48) 55%,rgba(5,16,35,.72)),url('/IMG-20260821-WA0000.jpg');
+    background-position:center 35%;
+  }
+  .hero h1{font-size:clamp(38px,10vw,48px);letter-spacing:-2px}
+  .hero .intro{font-size:14px}
+  .hero-foot{left:7%;right:7%;color:#e0e8f2}
+}
