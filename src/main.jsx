@@ -138,7 +138,6 @@ function Projects() {
       <span className="project-no">{p.number}</span>
       <div><small>{p.type}</small><h3>{p.title}</h3><p>{p.text}</p><p className="project-contribution"><strong>Contribution:</strong> {p.contribution}</p>{p.url ? <a className="project-link" href={p.url} target="_blank" rel="noreferrer">{p.linkLabel} <ArrowUpRight size={15}/></a> : <span className="project-status">Collaborative research experience</span>}</div>
     </article>)}</div></section>
-    <section className="content-panel soft"><p className="eyebrow">UPDATES</p><h2>Keep learning.<br/><em>Keep building.</em></h2><p>I'll add more projects here as I complete them.</p></section>
   </main>;
 }
 
