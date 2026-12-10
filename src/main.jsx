@@ -15,7 +15,8 @@ const timeline = [
   ['2024–2025', 'Ideal Africa Challenge', 'Team participation in an Africa-focused project inspired by AU Agenda 2063.']
 ];
 const nav = [['Home','/'],['About','/about'],['Focus areas','/focus'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
-const path = window.location.pathname.replace(/\\/+$/, '') || '/';
+const rawPath = window.location.pathname;
+const path = rawPath.length > 1 && rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath;
 
 function Header(){const [open,setOpen]=React.useState(false);return <header className="header"><a className="brand" href="/">G<span>.</span></a><button className="menu" onClick={()=>setOpen(!open)} aria-label="Toggle navigation">{open?<X/>:<Menu/>}</button><nav className={open?'nav show':'nav'}>{nav.map(([label,url])=><a key={url} className={path===url?'active':''} href={url} onClick={()=>setOpen(false)}>{label}</a>)}<a className="nav-cta" href="/contact">Get in touch <ArrowUpRight size={16}/></a></nav></header>}
 function Footer(){return <footer><a className="brand" href="/">G<span>.</span></a><span>© {new Date().getFullYear()} Gospel Twumasi Agyemang Duah</span><div className="social"><a href="https://github.com/qwametwumasiagyemangduah-jpg" aria-label="GitHub"><Github/></a><a href="https://www.linkedin.com/in/gospel-agyemang-duah-44aa76426/" aria-label="LinkedIn"><Linkedin/></a><a href="mailto:hello@gospeltwumasi.com" aria-label="Email"><Mail/></a></div></footer>}
