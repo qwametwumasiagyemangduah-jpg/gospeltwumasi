@@ -39,6 +39,7 @@ const projects = [
 ];
 
 const timeline = [
+  ['2026–2027', 'Diploma in Computer Science · Nexford University', 'Currently studying Computer Science, with the programme expected to run until June 2027.'],
   ['2026', 'Sankofa STEM Fellowship', 'Joined Team Alpha to study bacteria found in the midgut of mosquitoes.'],
   ['2026', 'Leadership Dairy Training Program', 'Participated in a leadership programme organised by Youth Arise.'],
   ['2025–2026', 'SRC President · Ejisuman SHS', 'Served as SRC President, representing students and helping organise school activities.'],
@@ -99,7 +100,7 @@ function Home() {
     <section className="home-highlights">
       <div><p className="eyebrow">AT A GLANCE</p><h2>A few things<br/><em>I've been involved in.</em></h2></div>
       <div className="highlight-list">
-        <p><GraduationCap/><span><strong>Education</strong>General Science · Ejisuman SHS</span></p>
+        <p><GraduationCap/><span><strong>Current studies</strong>Diploma in Computer Science · Nexford University</span></p>
         <p><Users/><span><strong>Leadership</strong>SRC President · 2025–2026</span></p>
         <p><FlaskConical/><span><strong>Research</strong>Sankofa STEM Fellowship · 2026</span></p>
       </div>
@@ -118,7 +119,7 @@ function About() {
       </div>
     </section>
     <section className="about-facts">
-      <article><span>01 / EDUCATION</span><h3>My studies</h3><p>My academic background is in General Science at Ejisuman Senior High School. Studying science has strengthened my interest in how things work and how evidence can be used to answer questions.</p></article>
+      <article><span>01 / EDUCATION</span><h3>My studies</h3><p>I am currently studying for a Diploma in Computer Science at Nexford University, with the programme expected to run until June 2027. Before this, I studied General Science at Ejisuman Senior High School.</p></article>
       <article><span>02 / LEADERSHIP</span><h3>Service and responsibility</h3><p>As SRC President at Ejisuman SHS during 2025–2026, The role involved representing students, helping organise school activities and working with others on issues raised by the student body.</p></article>
       <article><span>03 / BUILDING</span><h3>Technology and research</h3><p>I have built websites and joined a research team through the Sankofa STEM Fellowship.</p></article>
     </section>
