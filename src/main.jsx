@@ -81,7 +81,7 @@ function Home() {
         <p className="eyebrow"><span/> PERSONAL WEBSITE</p>
         <h1>Gospel Twumasi<br/><em>Agyemang Duah.</em></h1>
         <p className="lead">Leadership. Innovation. Public service.</p>
-        <p className="intro">I am a Ghanaian student with interests in leadership, technology, research and public service. I enjoy taking on projects, learning new skills and finding practical ways to use what I learn.</p>
+        <p className="intro">I am a Ghanaian student driven by curiosity, leadership and a desire to make a meaningful contribution to society. My interests span technology, scientific research, governance and public service. Through leadership roles, collaborative projects and continuous learning, I am building the knowledge and experience to turn ideas into meaningful action.</p>
         <div className="actions"><a className="button primary" href="/about">Discover my story <ArrowUpRight size={17}/></a><a className="text-link" href="/projects">Explore my work</a></div>
       </div>
       <div className="hero-art"><img className="hero-logo" src="/gta-monogram.svg" alt="Interwoven GTD initials in navy blue"/><div className="art-caption">Learning by doing <span>↗</span></div></div>
