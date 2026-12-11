@@ -94,7 +94,7 @@ function Home() {
       <p>Here you can find out more about me, the work I have done and the things I am interested in.</p>
       <div className="overview-grid">
         <a href="/about"><Users/><h3>About me</h3><p>My background and interests.</p><ArrowUpRight/></a>
-        <a href="/focus"><Compass/><h3>Focus areas</h3><p>The subjects I want to learn more about.</p><ArrowUpRight/></a>
+        <a href="/interests"><Compass/><h3>Interests & ideas</h3><p>The subjects I want to learn more about.</p><ArrowUpRight/></a>
         <a href="/projects"><Code2/><h3>Selected work</h3><p>Digital projects and collaborative research.</p><ArrowUpRight/></a>
       </div>
     </section>
