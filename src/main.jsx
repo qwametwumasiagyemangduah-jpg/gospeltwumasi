@@ -269,9 +269,8 @@ function Experience() {
     ['2026','Leadership Dairy Training Program','Participated in the programme organised by Youth Arise.']
   ];
   const photos = [
-    ['/IMG-20260825-WA0106.jpg','Ideal Africa Challenge · 2026'],
-    ['/IMG-20260821-WA0001.jpg','Project and programme moments'],
-    ['/IMG-20260821-WA0006.jpg','Research and collaboration']
+    ['/IMG-20260825-WA0106.jpg','Ideal Africa Challenge · 2026','A photograph from my participation in the Ideal Africa Challenge, inspired by the African Union’s Agenda 2063.'],
+    ['/IMG-20260821-WA0006.jpg','Sankofa STEM Fellowship · Research','A photograph from my research and collaboration experience with Team Alpha.']
   ];
   return <main className="inner-page">
     <PageIntro number="02" label="EDUCATION, LEADERSHIP & EXPERIENCE" title={<>What I've learned<br/><em>by getting involved.</em></>} sub="My studies, practical skills, leadership roles, programmes and experiences in one place."/>
@@ -282,7 +281,7 @@ function Experience() {
     <section className="content-panel"><p className="eyebrow">PRACTICAL SKILLS</p><div className="skills-grid">{skills.map(([title,desc],i)=><article key={title}><span>0{i+1}</span><h2>{title}</h2><p>{desc}</p></article>)}</div><p className="skills-note">These are areas I have worked with while building websites and learning Computer Science. I am continuing to develop my knowledge and experience.</p></section>
     <section className="content-panel"><p className="eyebrow">LEADERSHIP & MILESTONES</p><div className="timeline">{achievements.map(([year,title,desc])=><article key={title}><span>{year}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div></section>
     <section className="content-panel soft"><p className="eyebrow">LEADERSHIP & GOVERNANCE</p><h2>Responsibility in<br/><em>service of others.</em></h2><p>I see leadership as listening, working with others and taking responsibility. My experiences have strengthened my interest in public administration, accountability, youth participation and how institutions serve people.</p></section>
-    <section className="content-panel"><p className="eyebrow">PHOTOGRAPHS & EXPERIENCES</p><div className="media-grid">{photos.map(([src,title])=><article key={src}><img src={src} alt={title}/><div><h3>{title}</h3></div></article>)}</div></section>
+    <section className="content-panel"><p className="eyebrow">PHOTOGRAPHS & EXPERIENCES</p><div className="media-grid">{photos.map(([src,title,desc])=><article key={src}><img src={src} alt={title}/><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div></section>
     <section className="journey-note"><div><p className="eyebrow">STILL IN PROGRESS</p><h2>More to learn.<br/><em>More to do.</em></h2></div><p>I plan to keep studying, improving my skills and taking part in projects that challenge me.</p></section>
   </main>;
 }
