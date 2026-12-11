@@ -47,7 +47,7 @@ const timeline = [
   ['2026', 'Director, General Administration · Youth Parliament Ghana', 'Serving within the Ministry of Communications, Digital Technology and Innovations in Youth Parliament Ghana.']
 ];
 
-const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Achievements','/achievements'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
+const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Achievements','/achievements'],['Leadership','/leadership'],['Journal','/journal'],['Projects','/projects'],['Media','/media'],['Journey','/journey'],['Contact','/contact']];
 const rawPath = window.location.pathname;
 const path = rawPath.length > 1 && rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath;
 
@@ -211,6 +211,46 @@ function Journey() {
   </main>;
 }
 
+
+function Leadership() {
+  return <main className="inner-page">
+    <PageIntro number="06" label="LEADERSHIP & GOVERNANCE" title={<>Leadership through<br/><em>service and responsibility.</em></>} sub="A record of the roles and experiences that have shaped my interest in public affairs, administration and service."/>
+    <section className="content-panel leadership-lead"><p className="eyebrow">MY APPROACH</p><h2>Leadership is<br/><em>responsibility in action.</em></h2><p>I see leadership as listening, working with others and taking responsibility for the tasks entrusted to me. My experiences in student leadership and Youth Parliament Ghana have strengthened my interest in how organisations serve people and how public institutions work.</p></section>
+    <section className="content-panel leadership-grid">
+      <article><span>2025–2026 · EJISUMAN SHS</span><h3>SRC President</h3><p>Served as SRC President, representing a student community of around 3,500 and working with students and school stakeholders on concerns raised by the student body.</p></article>
+      <article><span>2026 · YOUTH PARLIAMENT GHANA</span><h3>Director, General Administration</h3><p>Serving within the Ministry of Communications, Digital Technology and Innovations in Youth Parliament Ghana, with a focus on general administration and supporting the ministry’s work.</p></article>
+      <article><span>2026 · YOUTH ARISE</span><h3>Leadership Dairy Training Program</h3><p>Participated in a leadership development programme focused on strengthening understanding of leadership, responsibility and working with others.</p></article>
+    </section>
+    <section className="content-panel soft"><p className="eyebrow">AREAS I'M LEARNING ABOUT</p><h2>Governance, institutions<br/><em>and public service.</em></h2><p>I'm interested in public administration, accountability, youth participation and the role technology can play in making institutions more accessible and effective.</p></section>
+  </main>;
+}
+
+function Journal() {
+  const posts = [
+    {date:'A NOTE ON LEADERSHIP',title:'Leadership begins with responsibility',text:'A title may create an opportunity to lead, but it is the work behind it that gives the role meaning. Listening carefully, communicating clearly and following through are habits I want to keep developing.'},
+    {date:'TECHNOLOGY & SOCIETY',title:'Building technology with people in mind',text:'A useful digital project should do more than look good. It should make information easier to find, reduce friction and help people complete something that matters to them.'},
+    {date:'AFRICA & DEVELOPMENT',title:'Thinking about Africa’s future',text:'Conversations about development should include young people, practical ideas and a willingness to learn from evidence. I want to keep exploring how education, innovation and effective institutions can contribute.'}
+  ];
+  return <main className="inner-page">
+    <PageIntro number="07" label="NOTES & REFLECTIONS" title={<>Ideas I'm<br/><em>thinking about.</em></>} sub="Short reflections on leadership, technology, education and African development."/>
+    <section className="content-panel journal-grid">{posts.map((p,i)=><article key={p.title}><span>{p.date} · NOTE 0{i+1}</span><h2>{p.title}</h2><p>{p.text}</p><small>Personal reflection</small></article>)}</section>
+    <section className="content-panel soft"><p className="eyebrow">AN ONGOING JOURNAL</p><h2>More questions.<br/><em>Better thinking.</em></h2><p>This space will grow as I learn, take part in projects and develop ideas worth sharing.</p></section>
+  </main>;
+}
+
+function Media() {
+  const items = [
+    {src:'/IMG-20260825-WA0106.jpg',title:'Ideal Africa Challenge · 2026',desc:'A photograph associated with my participation in the challenge.'},
+    {src:'/IMG-20260821-WA0001.jpg',title:'Project and programme moments',desc:'A photograph from my collection of project-related experiences.'},
+    {src:'/IMG-20260821-WA0006.jpg',title:'Research and collaboration',desc:'A photograph from my collection of learning and collaboration.'}
+  ];
+  return <main className="inner-page">
+    <PageIntro number="08" label="MEDIA & RECOGNITION" title={<>A visual record<br/><em>of the journey.</em></>} sub="Selected photographs and milestones from programmes, projects and learning experiences."/>
+    <section className="content-panel media-grid">{items.map(item=><article key={item.src}><img src={item.src} alt={item.title}/><div><h3>{item.title}</h3><p>{item.desc}</p></div></article>)}</section>
+    <section className="content-panel media-note"><p className="eyebrow">DOCUMENTATION</p><h2>Certificates and<br/><em>formal recognition.</em></h2><p>This section can also hold verified certificates, official programme records, event features and published mentions as they become available. Only confirmed documents and recognitions will be displayed.</p></section>
+  </main>;
+}
+
 function Contact() {
   const emails = [
     {label:'Primary email',address:'gospelagyemangduah@gmail.com'},
@@ -238,10 +278,10 @@ function Contact() {
 }
 
 function App() {
-  const pages = {"/":Home,"/about":About,"/education":Education,"/skills":Skills,"/achievements":Achievements,"/focus":Focus,"/projects":Projects,"/journey":Journey,"/contact":Contact};
+  const pages = {"/":Home,"/about":About,"/education":Education,"/skills":Skills,"/achievements":Achievements,"/leadership":Leadership,"/journal":Journal,"/media":Media,"/focus":Focus,"/projects":Projects,"/journey":Journey,"/contact":Contact};
   const Page = pages[path];
   React.useEffect(() => {
-    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/education':'Education | Gospel Twumasi Agyemang Duah','/skills':'Skills | Gospel Twumasi Agyemang Duah','/achievements':'Achievements & Impact | Gospel Twumasi Agyemang Duah','/focus':'Focus Areas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/journey':'Journey | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
+    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/education':'Education | Gospel Twumasi Agyemang Duah','/skills':'Skills | Gospel Twumasi Agyemang Duah','/achievements':'Achievements & Impact | Gospel Twumasi Agyemang Duah','/leadership':'Leadership & Governance | Gospel Twumasi Agyemang Duah','/journal':'Notes & Reflections | Gospel Twumasi Agyemang Duah','/media':'Media & Recognition | Gospel Twumasi Agyemang Duah','/focus':'Focus Areas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/journey':'Journey | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
     document.title = titles[path] || 'Page Not Found | Gospel Twumasi Agyemang Duah';
     const descriptions = {'/':'Personal website of Gospel Twumasi Agyemang Duah, a Ghanaian Computer Science student.','/about':'Learn about Gospel Twumasi Agyemang Duah and his background.','/education':'Education history of Gospel Twumasi Agyemang Duah, including Nexford University and Ejisuman SHS.','/skills':'Practical skills and experience in website projects, digital work and research.','/achievements':'Student leadership, research, community service and programme milestones of Gospel Twumasi Agyemang Duah.','/focus':'Explore the interests of Gospel Twumasi Agyemang Duah: leadership, technology, research and public service.','/projects':'Explore digital projects and research experiences by Gospel Twumasi Agyemang Duah.','/journey':'Selected education, leadership, research and collaboration milestones in the journey of Gospel Twumasi Agyemang Duah.','/contact':'Connect with Gospel Twumasi Agyemang Duah through LinkedIn, GitHub and Instagram.'};
     let meta = document.querySelector('meta[name="description"]');
