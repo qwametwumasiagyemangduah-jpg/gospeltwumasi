@@ -508,3 +508,28 @@ footer .brand-logo{width:48px;height:42px}
 @media (max-width:700px) {
  .achievements-grid { grid-template-columns:1fr; }
 }
+
+
+/* Refined contact page */
+.contact-welcome { display:grid; grid-template-columns:1fr 1fr; gap:2rem; align-items:end; margin-bottom:1.25rem; }
+.contact-welcome h2,.contact-email-panel h2,.contact-social-panel h2 { color:#102b4d; margin:.5rem 0 0; }
+.contact-welcome > p { color:#596a80; line-height:1.85; max-width:570px; margin:0; }
+.contact-methods { display:grid; grid-template-columns:1.1fr .9fr; gap:1.25rem; }
+.contact-email-panel,.contact-social-panel { background:#fff; border:1px solid #e2e9f1; padding:clamp(1.4rem,3vw,2.25rem); min-width:0; }
+.contact-support { color:#64748b; line-height:1.7; margin:.7rem 0 1.4rem; }
+.email-list { display:grid; gap:.7rem; }
+.email-item { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem; background:#f4f7fb; color:#173b68; text-decoration:none; min-width:0; transition:background .2s ease,transform .2s ease; }
+.email-item:hover { background:#eaf1f9; transform:translateY(-2px); }
+.email-item span { display:grid; gap:.35rem; min-width:0; }
+.email-item small { color:#6b7d93; font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; }
+.email-item strong { overflow-wrap:anywhere; font-size:clamp(.83rem,1.3vw,1rem); }
+.contact-social-panel .contact-links { margin-top:1.4rem; }
+.contact-bottom { margin:1.25rem 0 3rem; padding:1.5rem clamp(1.4rem,3vw,2.25rem); background:#0b2342; color:#fff; }
+.contact-bottom .eyebrow { color:#a9c4e3; }
+.contact-bottom > p:last-child { font-size:clamp(1rem,2vw,1.25rem); line-height:1.7; margin:.65rem 0 0; }
+.contact-bottom span { color:#8fb7e2; padding:0 .25rem; }
+@media(max-width:760px) {
+ .contact-welcome,.contact-methods { grid-template-columns:1fr; }
+ .contact-welcome { gap:1rem; }
+ .email-item strong { font-size:.88rem; }
+}
