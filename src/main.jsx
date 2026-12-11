@@ -47,7 +47,7 @@ const timeline = [
   ['2026', 'Director, General Administration · Youth Parliament Ghana', 'Serving within the Ministry of Communications, Digital Technology and Innovations in Youth Parliament Ghana.']
 ];
 
-const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Achievements','/achievements'],['Leadership','/leadership'],['Journal','/journal'],['Projects','/projects'],['Media','/media'],['Journey','/journey'],['Contact','/contact']];
+const nav = [['Home','/'],['About','/about'],['Experience','/experience'],['Interests','/interests'],['Projects','/projects'],['Contact','/contact']];
 const rawPath = window.location.pathname;
 const path = rawPath.length > 1 && rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath;
 
@@ -259,6 +259,61 @@ function Media() {
   </main>;
 }
 
+function Experience() {
+  const skills = [['HTML & CSS','Page structure, layouts and visual presentation.'],['JavaScript','Website behaviour and interactivity.'],['React','Building pages and reusable components.'],['GitHub & Vercel','Managing code and deploying websites.'],['Website design','Planning content and responsive layouts.'],['Research and teamwork','Collaborative research through the Sankofa STEM Fellowship.']];
+  const achievements = [
+    ['2025–2026','SRC President · Ejisuman SHS','Represented students and helped address concerns and organise school activities.'],
+    ['2026','Sankofa STEM Fellowship','Joined Team Alpha to take part in research into bacteria found in the midgut of mosquitoes.'],
+    ['2026','Ideal Africa Challenge','Reached the final stage of a challenge inspired by the African Union’s Agenda 2063.'],
+    ['2026','Director, General Administration · Youth Parliament Ghana','Serving within the Ministry of Communications, Digital Technology and Innovations.'],
+    ['2026','Leadership Dairy Training Program','Participated in the programme organised by Youth Arise.']
+  ];
+  const photos = [
+    ['/IMG-20260825-WA0106.jpg','Ideal Africa Challenge · 2026'],
+    ['/IMG-20260821-WA0001.jpg','Project and programme moments'],
+    ['/IMG-20260821-WA0006.jpg','Research and collaboration']
+  ];
+  return <main className="inner-page">
+    <PageIntro number="02" label="EDUCATION, LEADERSHIP & EXPERIENCE" title={<>What I've learned<br/><em>by getting involved.</em></>} sub="My studies, practical skills, leadership roles, programmes and experiences in one place."/>
+    <section className="content-panel"><p className="eyebrow">EDUCATION</p><div className="education-list">
+      <article><span className="education-date">2026 – April 2027</span><div><h2>Online Diploma in Computer Science</h2><h3>Nexford University</h3><p>Currently studying online for a Diploma in Computer Science, with the programme expected to run until April 2027.</p></div></article>
+      <article><span className="education-date">PREVIOUS</span><div><h2>General Science</h2><h3>Ejisuman Senior High School</h3><p>Completed my secondary education in the General Science programme.</p></div></article>
+    </div></section>
+    <section className="content-panel"><p className="eyebrow">PRACTICAL SKILLS</p><div className="skills-grid">{skills.map(([title,desc],i)=><article key={title}><span>0{i+1}</span><h2>{title}</h2><p>{desc}</p></article>)}</div><p className="skills-note">These are areas I have worked with while building websites and learning Computer Science. I am continuing to develop my knowledge and experience.</p></section>
+    <section className="content-panel"><p className="eyebrow">LEADERSHIP & MILESTONES</p><div className="timeline">{achievements.map(([year,title,desc])=><article key={title}><span>{year}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div></section>
+    <section className="content-panel soft"><p className="eyebrow">LEADERSHIP & GOVERNANCE</p><h2>Responsibility in<br/><em>service of others.</em></h2><p>I see leadership as listening, working with others and taking responsibility. My experiences have strengthened my interest in public administration, accountability, youth participation and how institutions serve people.</p></section>
+    <section className="content-panel"><p className="eyebrow">PHOTOGRAPHS & EXPERIENCES</p><div className="media-grid">{photos.map(([src,title])=><article key={src}><img src={src} alt={title}/><div><h3>{title}</h3></div></article>)}</div></section>
+    <section className="journey-note"><div><p className="eyebrow">STILL IN PROGRESS</p><h2>More to learn.<br/><em>More to do.</em></h2></div><p>I plan to keep studying, improving my skills and taking part in projects that challenge me.</p></section>
+  </main>;
+}
+
+function Interests() {
+  return <main className="inner-page">
+    <PageIntro number="03" label="INTERESTS & IDEAS" title={<>What I'm curious<br/><em>about.</em></>} sub="The subjects I care about, the questions I explore and the ideas shaping my aspirations."/>
+    <section className="content-panel"><div className="focus-grid">
+      <article><Users/><h3>Leadership & governance</h3><p>Student leadership, public administration, accountable institutions and community engagement.</p></article>
+      <article><Code2/><h3>Technology</h3><p>Building useful digital experiences and exploring how technology can solve real problems.</p></article>
+      <article><FlaskConical/><h3>Science & research</h3><p>Scientific inquiry, research and learning how to assess evidence.</p></article>
+      <article><BookOpen/><h3>Education & public service</h3><p>Expanding access to knowledge and understanding how public decisions affect people.</p></article>
+      <article><Globe2/><h3>African development</h3><p>Pan-African cooperation, sustainable development and the future envisioned in Agenda 2063.</p></article>
+      <article><HeartHandshake/><h3>Human wellbeing</h3><p>An interest in human nutrition, health education and improving quality of life.</p></article>
+    </div></section>
+    <section className="content-panel journal-grid">
+      <article><span>A NOTE ON LEADERSHIP</span><h2>Leadership begins with responsibility</h2><p>A title may create an opportunity to lead, but it is the work behind it that gives the role meaning. Listening carefully, communicating clearly and following through are habits I want to keep developing.</p></article>
+      <article><span>TECHNOLOGY & SOCIETY</span><h2>Building technology with people in mind</h2><p>A useful digital project should do more than look good. It should make information easier to find, reduce friction and help people complete something that matters to them.</p></article>
+      <article className="agenda-journal-card"><span>AFRICA & DEVELOPMENT · AGENDA 2063</span><h2>The Africa We Want: all seven aspirations</h2><p>Agenda 2063 is the African Union’s shared blueprint for an integrated, prosperous and peaceful Africa, driven by its own citizens. Its seven aspirations set out a continent-wide vision for the future.</p><div className="agenda-aspirations">
+        <article><b>01</b><h3>A prosperous Africa</h3><p>Inclusive growth and sustainable development.</p></article>
+        <article><b>02</b><h3>An integrated continent</h3><p>Political unity, Pan-Africanism and the African Renaissance.</p></article>
+        <article><b>03</b><h3>Good governance</h3><p>Democracy, human rights, justice and the rule of law.</p></article>
+        <article><b>04</b><h3>Peace and security</h3><p>A peaceful and secure Africa.</p></article>
+        <article><b>05</b><h3>Cultural identity</h3><p>Common heritage, shared values and ethics.</p></article>
+        <article><b>06</b><h3>People-driven development</h3><p>Unlocking the potential of African people, especially women and youth, while caring for children.</p></article>
+        <article><b>07</b><h3>A global partner</h3><p>A strong, united, resilient and influential Africa in the world.</p></article>
+      </div><a className="agenda-source" href="https://www.au.int/en/agenda2063/aspirations" target="_blank" rel="noreferrer">Explore the African Union’s official Agenda 2063 aspirations ↗</a></article>
+    </section>
+  </main>;
+}
+
 function Contact() {
   const emails = [
     {label:'Primary email',address:'gospelagyemangduah@gmail.com'},
@@ -286,12 +341,12 @@ function Contact() {
 }
 
 function App() {
-  const pages = {"/":Home,"/about":About,"/education":Education,"/skills":Skills,"/achievements":Achievements,"/leadership":Leadership,"/journal":Journal,"/media":Media,"/focus":Focus,"/projects":Projects,"/journey":Journey,"/contact":Contact};
+  const pages = {"/":Home,"/about":About,"/experience":Experience,"/interests":Interests,"/projects":Projects,"/contact":Contact,"/education":Experience,"/skills":Experience,"/achievements":Experience,"/leadership":Experience,"/journal":Interests,"/media":Experience,"/focus":Interests,"/journey":Experience};
   const Page = pages[path];
   React.useEffect(() => {
-    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/education':'Education | Gospel Twumasi Agyemang Duah','/skills':'Skills | Gospel Twumasi Agyemang Duah','/achievements':'Achievements & Impact | Gospel Twumasi Agyemang Duah','/leadership':'Leadership & Governance | Gospel Twumasi Agyemang Duah','/journal':'Notes & Reflections | Gospel Twumasi Agyemang Duah','/media':'Media & Recognition | Gospel Twumasi Agyemang Duah','/focus':'Focus Areas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/journey':'Journey | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
+    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/experience':'Experience | Gospel Twumasi Agyemang Duah','/interests':'Interests & Ideas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
     document.title = titles[path] || 'Page Not Found | Gospel Twumasi Agyemang Duah';
-    const descriptions = {'/':'Personal website of Gospel Twumasi Agyemang Duah, a Ghanaian Computer Science student.','/about':'Learn about Gospel Twumasi Agyemang Duah and his background.','/education':'Education history of Gospel Twumasi Agyemang Duah, including Nexford University and Ejisuman SHS.','/skills':'Practical skills and experience in website projects, digital work and research.','/achievements':'Student leadership, research, community service and programme milestones of Gospel Twumasi Agyemang Duah.','/focus':'Explore the interests of Gospel Twumasi Agyemang Duah: leadership, technology, research and public service.','/projects':'Explore digital projects and research experiences by Gospel Twumasi Agyemang Duah.','/journey':'Selected education, leadership, research and collaboration milestones in the journey of Gospel Twumasi Agyemang Duah.','/contact':'Connect with Gospel Twumasi Agyemang Duah through LinkedIn, GitHub and Instagram.'};
+    const descriptions = {'/':'Personal website of Gospel Twumasi Agyemang Duah, a Ghanaian Computer Science student.','/about':'Learn about Gospel Twumasi Agyemang Duah and his background.','/experience':'Education, skills, leadership, achievements and experiences of Gospel Twumasi Agyemang Duah.','/interests':'Interests and reflections on leadership, technology, science, public service and African development.','/projects':'Explore digital projects and research experiences by Gospel Twumasi Agyemang Duah.','/contact':'Connect with Gospel Twumasi Agyemang Duah through his social profiles and email.'};
     let meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', descriptions[path] || 'Personal website of Gospel Twumasi Agyemang Duah.');
   }, []);
