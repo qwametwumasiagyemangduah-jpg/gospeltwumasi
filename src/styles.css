@@ -477,3 +477,11 @@ footer .brand-logo{width:48px;height:42px}
       linear-gradient(90deg,rgba(5,16,35,.20),rgba(5,16,35,.20));
   }
 }
+
+
+/* Ideal Africa Challenge photograph on the Journey page */
+.page-intro.photo-ideal-africa::after {
+  background-image: url('/IMG-20260825-WA0106.jpg');
+  background-size: cover;
+  background-position: center 42%;
+}
