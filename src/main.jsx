@@ -1,6 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowUpRight, Menu, X, Linkedin, Github, Instagram, Lightbulb, Users, Code2, BookOpen, Compass, GraduationCap, BriefcaseBusiness, FlaskConical, Globe2 } from 'lucide-react';
+import { ArrowUpRight, Menu, X, Linkedin, Github, Instagram, Lightbulb, Users, Code2, BookOpen, Compass, GraduationCap, BriefcaseBusiness, FlaskConical, Globe2, Award, HeartHandshake } from 'lucide-react';
 import './styles.css';
 
 const socialLinks = [
@@ -46,7 +46,7 @@ const timeline = [
   ['2026', 'Ideal Africa Challenge', "Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage."]
 ];
 
-const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
+const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Achievements','/achievements'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
 const rawPath = window.location.pathname;
 const path = rawPath.length > 1 && rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath;
 
@@ -158,6 +158,33 @@ function Focus() {
   return <main className="inner-page"><PageIntro number="02" label="FOCUS AREAS" photo="photo-lab-team" title={<>What I'm<br/><em>interested in.</em></>} sub="The areas I spend time learning about and working in."/><section className="content-panel"><div className="focus-grid">{items.map(([Icon,title,desc])=><article key={title}><Icon/><h3>{title}</h3><p>{desc}</p></article>)}</div></section><section className="content-panel soft"><p className="eyebrow">AN OPEN JOURNEY</p><h2>Learning across<br/><em>disciplines.</em></h2><p>I am interested in how these areas overlap and how the skills I gain in one can help me in another.</p></section></main>;
 }
 
+
+function Achievements() {
+  const items = [
+    {year:'2025–2026', category:'STUDENT LEADERSHIP', title:'SRC President · Ejisuman SHS', text:'Served as SRC President, representing a student community of around 3,500 and helping address student concerns and organise school activities.', detail:'Worked with students and school stakeholders on initiatives including the school sound system, dormitory fans and the final-year dinner.'},
+    {year:'2026', category:'SCIENCE & RESEARCH', title:'Sankofa STEM Fellowship', text:'Selected to take part in the Sankofa STEM Fellowship and joined Team Alpha.', detail:'Collaborated on research exploring bacteria found in the midgut of mosquitoes.'},
+    {year:'2026', category:'PAN-AFRICAN IDEAS', title:'Ideal Africa Challenge', text:'Reached the final stage of the Ideal Africa Challenge, a programme inspired by the African Union’s Agenda 2063.', detail:'The experience gave me an opportunity to engage with ideas about Africa’s future and development.'},
+    {year:'2026', category:'LEADERSHIP DEVELOPMENT', title:'Leadership Dairy Training Program', text:'Participated in the Leadership Dairy Training Program organised by Youth Arise.', detail:'An opportunity to strengthen my understanding of leadership, responsibility and working with others.'},
+    {year:'SCHOOL SERVICE', category:'FAITH & COMMUNITY', title:'Scripture Union · Ejisuman SHS', text:'Served as a local organiser for Scripture Union at Ejisuman SHS.', detail:'Helped coordinate the participation of 56 students at the Scripture Union Ghana Ashanti Region conference.'}
+  ];
+  return <main className="inner-page achievements-page">
+    <PageIntro number="04" label="ACHIEVEMENTS & IMPACT" title={<>Work, service<br/><em>and milestones.</em></>} sub="A record of some of the responsibilities, programmes and experiences that have shaped my journey so far."/>
+    <section className="content-panel achievements-intro">
+      <p className="eyebrow">BEYOND THE CLASSROOM</p>
+      <h2>Experience is built<br/><em>by getting involved.</em></h2>
+      <p>These milestones reflect the different ways I have tried to contribute, learn and take responsibility — through student leadership, research, community service and leadership development.</p>
+    </section>
+    <section className="content-panel achievements-grid">
+      {items.map((item,i)=><article className="achievement-card" key={item.title}>
+        <div className="achievement-top"><span>{item.year}</span><Award size={20}/></div>
+        <p className="eyebrow">{item.category}</p>
+        <h3>{item.title}</h3><p>{item.text}</p><p className="achievement-detail">{item.detail}</p>
+      </article>)}
+    </section>
+    <section className="journey-note"><div><p className="eyebrow">STILL IN PROGRESS</p><h2>Not a finished story.<br/><em>Just the beginning.</em></h2></div><p>I see each experience as a chance to learn, improve and take on greater responsibility. I intend to keep building on these foundations.</p></section>
+  </main>;
+}
+
 function Projects() {
   return <main className="inner-page">
     <PageIntro number="03" label="PROJECTS & EXPERIENCE" photo="photo-award" title={<>Projects and<br/><em>research.</em></>} sub="Some websites I have worked on and a research programme I took part in."/>
@@ -191,12 +218,12 @@ function Contact() {
 }
 
 function App() {
-  const pages = {"/":Home,"/about":About,"/education":Education,"/skills":Skills,"/focus":Focus,"/projects":Projects,"/journey":Journey,"/contact":Contact};
+  const pages = {"/":Home,"/about":About,"/education":Education,"/skills":Skills,"/achievements":Achievements,"/focus":Focus,"/projects":Projects,"/journey":Journey,"/contact":Contact};
   const Page = pages[path];
   React.useEffect(() => {
-    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/education':'Education | Gospel Twumasi Agyemang Duah','/skills':'Skills | Gospel Twumasi Agyemang Duah','/focus':'Focus Areas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/journey':'Journey | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
+    const titles = {'/':'Gospel Twumasi Agyemang Duah | Personal Website','/about':'About | Gospel Twumasi Agyemang Duah','/education':'Education | Gospel Twumasi Agyemang Duah','/skills':'Skills | Gospel Twumasi Agyemang Duah','/achievements':'Achievements & Impact | Gospel Twumasi Agyemang Duah','/focus':'Focus Areas | Gospel Twumasi Agyemang Duah','/projects':'Projects | Gospel Twumasi Agyemang Duah','/journey':'Journey | Gospel Twumasi Agyemang Duah','/contact':'Contact | Gospel Twumasi Agyemang Duah'};
     document.title = titles[path] || 'Page Not Found | Gospel Twumasi Agyemang Duah';
-    const descriptions = {'/':'Personal website of Gospel Twumasi Agyemang Duah, a Ghanaian Computer Science student.','/about':'Learn about Gospel Twumasi Agyemang Duah and his background.','/education':'Education history of Gospel Twumasi Agyemang Duah, including Nexford University and Ejisuman SHS.','/skills':'Practical skills and experience in website projects, digital work and research.','/focus':'Explore the interests of Gospel Twumasi Agyemang Duah: leadership, technology, research and public service.','/projects':'Explore digital projects and research experiences by Gospel Twumasi Agyemang Duah.','/journey':'Selected education, leadership, research and collaboration milestones in the journey of Gospel Twumasi Agyemang Duah.','/contact':'Connect with Gospel Twumasi Agyemang Duah through LinkedIn, GitHub and Instagram.'};
+    const descriptions = {'/':'Personal website of Gospel Twumasi Agyemang Duah, a Ghanaian Computer Science student.','/about':'Learn about Gospel Twumasi Agyemang Duah and his background.','/education':'Education history of Gospel Twumasi Agyemang Duah, including Nexford University and Ejisuman SHS.','/skills':'Practical skills and experience in website projects, digital work and research.','/achievements':'Student leadership, research, community service and programme milestones of Gospel Twumasi Agyemang Duah.','/focus':'Explore the interests of Gospel Twumasi Agyemang Duah: leadership, technology, research and public service.','/projects':'Explore digital projects and research experiences by Gospel Twumasi Agyemang Duah.','/journey':'Selected education, leadership, research and collaboration milestones in the journey of Gospel Twumasi Agyemang Duah.','/contact':'Connect with Gospel Twumasi Agyemang Duah through LinkedIn, GitHub and Instagram.'};
     let meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute('content', descriptions[path] || 'Personal website of Gospel Twumasi Agyemang Duah.');
   }, []);
