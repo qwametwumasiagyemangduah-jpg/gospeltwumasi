@@ -209,10 +209,28 @@ function Journey() {
 }
 
 function Contact() {
-  return <main className="inner-page"><PageIntro number="05" label="CONTACT" title={<>Get in<br/><em>touch.</em></>} sub="You can reach me through any of the profiles below."/>
-    <section className="content-panel contact-section"><div className="contact-intro"><p className="eyebrow">MY PROFILES</p><h2>Find me<br/><em>online.</em></h2><p>I'm happy to connect with people working or learning in areas such as technology, research, education and public service.</p></div>
-      <div className="contact-links">{socialLinks.map(({label,url,Icon})=><a key={label} href={url} target="_blank" rel="noreferrer"><Icon/><span><strong>{label}</strong><small>{label === 'Instagram' ? '@qwame_twumasi08' : label === 'GitHub' ? 'Projects and code' : 'Professional profile'}</small></span><ArrowUpRight/></a>)}</div>
+  const emails = [
+    {label:'Primary email',address:'gospelagyemangduah@gmail.com'},
+    {label:'Alternative email',address:'qwametwumasiagyemangduah@gmail.com'}
+  ];
+  return <main className="inner-page contact-page">
+    <PageIntro number="05" label="CONTACT" title={<>Let's start<br/><em>a conversation.</em></>} sub="For opportunities, project enquiries, professional connections or simply to exchange ideas."/>
+    <section className="content-panel contact-welcome">
+      <div><p className="eyebrow">GET IN TOUCH</p><h2>Good things can<br/><em>start with a conversation.</em></h2></div>
+      <p>I'm open to connecting with people and organisations working across technology, research, education, leadership and public service. If something here resonates with you, feel free to reach out.</p>
     </section>
+    <section className="contact-methods">
+      <div className="contact-email-panel">
+        <p className="eyebrow">EMAIL</p><h2>Write to me.</h2>
+        <p className="contact-support">Choose the email address that works best for your enquiry.</p>
+        <div className="email-list">{emails.map(e=><a key={e.address} href={`mailto:${e.address}`} className="email-item"><span><small>{e.label}</small><strong>{e.address}</strong></span><ArrowUpRight/></a>)}</div>
+      </div>
+      <div className="contact-social-panel">
+        <p className="eyebrow">ELSEWHERE ONLINE</p><h2>Find me online.</h2>
+        <div className="contact-links">{socialLinks.map(({label,url,Icon})=><a key={label} href={url} target="_blank" rel="noreferrer"><Icon/><span><strong>{label}</strong><small>{label === 'Instagram' ? '@qwame_twumasi08' : label === 'GitHub' ? 'Projects and code' : 'Professional profile'}</small></span><ArrowUpRight/></a>)}</div>
+      </div>
+    </section>
+    <section className="contact-bottom"><p className="eyebrow">AREAS OF INTEREST</p><p>Technology <span>·</span> Research <span>·</span> Education <span>·</span> Leadership <span>·</span> Public service</p></section>
   </main>;
 }
 
