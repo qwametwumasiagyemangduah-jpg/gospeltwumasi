@@ -413,3 +413,67 @@ footer .brand-logo{width:48px;height:42px}
     letter-spacing: 1px;
   }
 }
+
+
+/* Consistent readable photographic headers across every inner page */
+.page-intro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    linear-gradient(90deg,rgba(5,16,35,.82) 0%,rgba(5,16,35,.65) 65%,rgba(5,16,35,.42) 100%),
+    linear-gradient(0deg,rgba(5,16,35,.42),rgba(5,16,35,.12) 70%);
+}
+.page-intro > * {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+}
+.page-intro .eyebrow {
+  color: #e2efff;
+  text-shadow: 0 2px 12px rgba(0,0,0,.65);
+}
+.page-intro h1 {
+  color: #fff;
+  line-height: 1.08;
+  overflow-wrap: break-word;
+  text-shadow: 0 3px 24px rgba(0,0,0,.55);
+}
+.page-intro h1 em { color: #a9d4ff; }
+.page-intro > p:last-child {
+  color: #f1f6fc;
+  line-height: 1.65;
+  text-shadow: 0 2px 14px rgba(0,0,0,.65);
+}
+@media(max-width:760px) {
+  .page-intro {
+    min-height: 430px;
+    height: auto;
+    padding: 68px 7% 76px;
+    justify-content: center;
+    gap: 0;
+  }
+  .page-intro .eyebrow {
+    margin-bottom: 16px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+  .page-intro h1 {
+    width: 100%;
+    font-size: clamp(36px, 9vw, 46px);
+    letter-spacing: -1.7px;
+  }
+  .page-intro > p:last-child {
+    width: 100%;
+    max-width: 540px;
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .page-intro::before {
+    background:
+      linear-gradient(180deg,rgba(5,16,35,.80) 0%,rgba(5,16,35,.66) 58%,rgba(5,16,35,.78) 100%),
+      linear-gradient(90deg,rgba(5,16,35,.20),rgba(5,16,35,.20));
+  }
+}
