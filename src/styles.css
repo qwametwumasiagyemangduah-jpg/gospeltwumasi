@@ -491,3 +491,20 @@ footer .brand-logo{width:48px;height:42px}
     background-position: 92% 42%;
   }
 }
+
+
+/* Achievements and impact page */
+.achievements-intro { margin-bottom: 1.25rem; }
+.achievements-intro h2 { margin: .4rem 0 1rem; }
+.achievements-intro > p:last-child { max-width: 680px; color: var(--muted, #62718a); line-height: 1.8; }
+.achievements-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1px; padding: 0; overflow: hidden; background: #dce4ef; }
+.achievement-card { background: #fff; padding: clamp(1.4rem,3vw,2.4rem); min-width: 0; }
+.achievement-top { display:flex; justify-content:space-between; align-items:center; color:#173b68; margin-bottom:2rem; }
+.achievement-top span { font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+.achievement-card .eyebrow { font-size:.68rem; color:#52749b; letter-spacing:.13em; }
+.achievement-card h3 { color:#102b4d; font-size:clamp(1.25rem,2vw,1.65rem); margin:.55rem 0 .8rem; }
+.achievement-card p { line-height:1.75; color:#596a80; }
+.achievement-card .achievement-detail { border-top:1px solid #e5ebf2; margin-top:1.2rem; padding-top:1rem; font-size:.93rem; }
+@media (max-width:700px) {
+ .achievements-grid { grid-template-columns:1fr; }
+}
