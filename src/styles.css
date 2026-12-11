@@ -556,3 +556,15 @@ footer .brand-logo{width:48px;height:42px}
 .media-note h2{margin:.5rem 0 1rem}
 @media(max-width:850px){.leadership-grid,.journal-grid,.media-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.leadership-grid,.journal-grid,.media-grid{grid-template-columns:1fr}.media-grid img{height:220px}}
+
+
+/* Seven Agenda 2063 aspirations */
+.agenda-journal-card{grid-column:1/-1}
+.agenda-journal-card>p{max-width:900px}
+.agenda-aspirations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:1.5rem 0;border-top:1px solid #e2eaf3}
+.agenda-aspirations article{display:grid;grid-template-columns:42px 1fr;column-gap:12px;align-content:start;padding:1.2rem .5rem;border-bottom:1px solid #e2eaf3}
+.agenda-aspirations article>b{grid-row:span 2;color:#5795cf;font-size:1.15rem}
+.agenda-aspirations article h3{font-size:1rem;color:#17365e;margin:0 0 .35rem}
+.agenda-aspirations article p{font-size:.85rem;line-height:1.65;color:#687b92;margin:0}
+.agenda-source{display:inline-block;margin-top:1rem;color:#347fbe;font-size:.85rem;font-weight:700}
+@media(max-width:600px){.agenda-aspirations{grid-template-columns:1fr}.agenda-journal-card{grid-column:auto}}
