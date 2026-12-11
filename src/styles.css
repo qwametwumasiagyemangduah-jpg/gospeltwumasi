@@ -533,3 +533,26 @@ footer .brand-logo{width:48px;height:42px}
  .contact-welcome { gap:1rem; }
  .email-item strong { font-size:.88rem; }
 }
+
+
+/* Leadership, journal and media additions */
+.leadership-lead h2{margin:.5rem 0 1rem}
+.leadership-lead>p:last-child{max-width:760px;color:#63758b;line-height:1.9}
+.leadership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding-top:0}
+.leadership-grid article,.journal-grid article{padding:2rem;border:1px solid #e1e9f2;background:#fff}
+.leadership-grid article>span,.journal-grid article>span{font-size:.68rem;letter-spacing:.1em;font-weight:700;color:#5795cf}
+.leadership-grid h3{font-size:1.25rem;color:#17365e;margin:1rem 0 .7rem}
+.leadership-grid p,.journal-grid p{font-size:.9rem;line-height:1.85;color:#66778d}
+.journal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.journal-grid h2{font-size:1.5rem;letter-spacing:-.7px;margin:1rem 0}
+.journal-grid small{display:inline-block;margin-top:.8rem;color:#5485b7;font-weight:700;font-size:.72rem}
+.media-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.media-grid article{border:1px solid #e1e9f2;background:#fff;overflow:hidden}
+.media-grid img{display:block;width:100%;height:230px;object-fit:cover}
+.media-grid article div{padding:1.25rem}
+.media-grid h3{font-size:1rem;color:#17365e;margin:0 0 .5rem}
+.media-grid p,.media-note>p:last-child{font-size:.86rem;line-height:1.8;color:#66778d}
+.media-note{padding-top:25px}
+.media-note h2{margin:.5rem 0 1rem}
+@media(max-width:850px){.leadership-grid,.journal-grid,.media-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.leadership-grid,.journal-grid,.media-grid{grid-template-columns:1fr}.media-grid img{height:220px}}
