@@ -39,7 +39,7 @@ const projects = [
 ];
 
 const timeline = [
-  ['2026–2027', 'Online Diploma in Computer Science · Nexford University', 'Currently studying online for a Diploma in Computer Science, with the programme expected to run until June 2027.'],
+  ['2026–2027', 'Online Diploma in Computer Science · Nexford University', 'Currently studying online for a Diploma in Computer Science, with the programme expected to run until April 2027.'],
   ['2026', 'Sankofa STEM Fellowship', 'Joined Team Alpha to study bacteria found in the midgut of mosquitoes.'],
   ['2026', 'Leadership Dairy Training Program', 'Participated in a leadership programme organised by Youth Arise.'],
   ['2025–2026', 'SRC President · Ejisuman SHS', 'Served as SRC President, representing students and helping organise school activities.'],
@@ -119,7 +119,7 @@ function About() {
       </div>
     </section>
     <section className="about-facts">
-      <article><span>01 / EDUCATION</span><h3>My studies</h3><p>I am currently studying online for a Diploma in Computer Science at Nexford University, with the programme expected to run until June 2027. Before this, I studied General Science at Ejisuman Senior High School.</p></article>
+      <article><span>01 / EDUCATION</span><h3>My studies</h3><p>I am currently studying online for a Diploma in Computer Science at Nexford University, with the programme expected to run until April 2027. Before this, I studied General Science at Ejisuman Senior High School.</p></article>
       <article><span>02 / LEADERSHIP</span><h3>Service and responsibility</h3><p>As SRC President at Ejisuman SHS during 2025–2026, I represented students, helped organise school activities and worked with others on issues raised by the student body.</p></article>
       <article><span>03 / BUILDING</span><h3>Technology and research</h3><p>I have built websites and joined a research team through the Sankofa STEM Fellowship.</p></article>
     </section>
@@ -132,7 +132,7 @@ function Education() {
   return <main className="inner-page">
     <PageIntro number="02" label="EDUCATION" title={<>Where I'm<br/><em>studying.</em></>} sub="My current studies and the school I attended before university."/>
     <section className="content-panel"><div className="education-list">
-      <article><span className="education-date">2026 – June 2027</span><div><p className="eyebrow">CURRENT STUDIES</p><h2>Online Diploma in Computer Science</h2><h3>Nexford University</h3><p>I am studying online for a Diploma in Computer Science. My programme is expected to run until June 2027.</p></div></article>
+      <article><span className="education-date">2026 – April 2027</span><div><p className="eyebrow">CURRENT STUDIES</p><h2>Online Diploma in Computer Science</h2><h3>Nexford University</h3><p>I am studying online for a Diploma in Computer Science. My programme is expected to run until April 2027.</p></div></article>
       <article><span className="education-date">PREVIOUS EDUCATION</span><div><p className="eyebrow">SECONDARY SCHOOL</p><h2>General Science</h2><h3>Ejisuman Senior High School</h3><p>This is where I completed my secondary education before moving on to my current studies.</p></div></article>
     </div></section>
   </main>;
