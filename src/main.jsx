@@ -161,7 +161,7 @@ function Focus() {
 
 function Achievements() {
   const items = [
-    {year:'2025–2026', category:'STUDENT LEADERSHIP', title:'SRC President · Ejisuman SHS', text:'Served as SRC President, representing a student community of around 3,500 and helping address student concerns and organise school activities.', detail:'Worked with students and school stakeholders on initiatives including the school sound system, dormitory fans and the final-year dinner.'},
+    {year:'2025–2026', category:'STUDENT LEADERSHIP', title:'SRC President · Ejisuman SHS', text:'Served as SRC President, representing a student community of around 3,500 and helping address student concerns and organise school activities.', detail:'Worked with students and school stakeholders on initiatives to improve student life and address concerns raised by the student body.'},
     {year:'2026', category:'SCIENCE & RESEARCH', title:'Sankofa STEM Fellowship', text:'Selected to take part in the Sankofa STEM Fellowship and joined Team Alpha.', detail:'Collaborated on research exploring bacteria found in the midgut of mosquitoes.'},
     {year:'2026', category:'PAN-AFRICAN IDEAS', title:'Ideal Africa Challenge', text:'Reached the final stage of the Ideal Africa Challenge, a programme inspired by the African Union’s Agenda 2063.', detail:'The experience gave me an opportunity to engage with ideas about Africa’s future and development.'},
     {year:'2026', category:'LEADERSHIP DEVELOPMENT', title:'Leadership Dairy Training Program', text:'Participated in the Leadership Dairy Training Program organised by Youth Arise.', detail:'An opportunity to strengthen my understanding of leadership, responsibility and working with others.'}
