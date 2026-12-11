@@ -43,7 +43,7 @@ const timeline = [
   ['2026', 'Sankofa STEM Fellowship', 'Joined Team Alpha to study bacteria found in the midgut of mosquitoes.'],
   ['2026', 'Leadership Dairy Training Program', 'Participated in a leadership programme organised by Youth Arise.'],
   ['2025–2026', 'SRC President · Ejisuman SHS', 'Served as SRC President, representing students and helping organise school activities.'],
-  ['2024–2025', 'Ideal Africa Challenge', "Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage."]
+  ['2026', 'Ideal Africa Challenge', "Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage."]
 ];
 
 const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
@@ -176,7 +176,7 @@ function Projects() {
 }
 
 function Journey() {
-  return <main className="inner-page"><PageIntro number="04" label="THE JOURNEY" photo="photo-lab-work" title={<>Education and<br/><em>experience.</em></>} sub="A few of the programmes and roles I have been part of."/>
+  return <main className="inner-page"><PageIntro number="04" label="THE JOURNEY" photo="photo-ideal-africa" title={<>Education and<br/><em>experience.</em></>} sub="A few of the programmes and roles I have been part of."/>
     <section className="content-panel"><div className="timeline">{timeline.map(([year,title,desc])=><article key={title}><span>{year}</span><div><h3>{title}</h3><p>{desc}</p></div></article>)}</div></section>
     <section className="journey-note"><div><p className="eyebrow">WHAT'S NEXT</p><h2>More to learn.<br/><em>More to do.</em></h2></div><p>I plan to keep studying, improving my skills and taking part in projects that challenge me.</p></section>
   </main>;
