@@ -43,7 +43,8 @@ const timeline = [
   ['2026', 'Sankofa STEM Fellowship', 'Joined Team Alpha to study bacteria found in the midgut of mosquitoes.'],
   ['2026', 'Leadership Dairy Training Program', 'Participated in a leadership programme organised by Youth Arise.'],
   ['2025–2026', 'SRC President · Ejisuman SHS', 'Served as SRC President, representing students and helping organise school activities.'],
-  ['2026', 'Ideal Africa Challenge', "Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage."]
+  ['2026', 'Ideal Africa Challenge', "Took part in the Ideal Africa Challenge, which was based on the goals of the African Union's Agenda 2063. I reached the final stage."],
+  ['2026', 'Director, General Administration · Youth Parliament Ghana', 'Serving within the Ministry of Communications, Digital Technology and Innovations in Youth Parliament Ghana.']
 ];
 
 const nav = [['Home','/'],['About','/about'],['Education','/education'],['Skills','/skills'],['Achievements','/achievements'],['Projects','/projects'],['Journey','/journey'],['Contact','/contact']];
@@ -102,6 +103,7 @@ function Home() {
       <div className="highlight-list">
         <p><GraduationCap/><span><strong>Current studies</strong>Diploma in Computer Science · Nexford University</span></p>
         <p><Users/><span><strong>Leadership</strong>SRC President · 2025–2026</span></p>
+        <p><BriefcaseBusiness/><span><strong>Youth Parliament Ghana</strong>Director, General Administration</span></p>
         <p><FlaskConical/><span><strong>Research</strong>Sankofa STEM Fellowship · 2026</span></p>
       </div>
     </section>
@@ -164,6 +166,7 @@ function Achievements() {
     {year:'2025–2026', category:'STUDENT LEADERSHIP', title:'SRC President · Ejisuman SHS', text:'Served as SRC President, representing a student community of around 3,500 and helping address student concerns and organise school activities.', detail:'Worked with students and school stakeholders on initiatives to improve student life and address concerns raised by the student body.'},
     {year:'2026', category:'SCIENCE & RESEARCH', title:'Sankofa STEM Fellowship', text:'Selected to take part in the Sankofa STEM Fellowship and joined Team Alpha.', detail:'Collaborated on research exploring bacteria found in the midgut of mosquitoes.'},
     {year:'2026', category:'PAN-AFRICAN IDEAS', title:'Ideal Africa Challenge', text:'Reached the final stage of the Ideal Africa Challenge, a programme inspired by the African Union’s Agenda 2063.', detail:'The experience gave me an opportunity to engage with ideas about Africa’s future and development.'},
+    {year:'2026', category:'YOUTH PARLIAMENT GHANA', title:'Director, General Administration', text:'Serving in the Ministry of Communications, Digital Technology and Innovations within Youth Parliament Ghana.', detail:'The role focuses on general administration and supporting the ministry’s work.'},
     {year:'2026', category:'LEADERSHIP DEVELOPMENT', title:'Leadership Dairy Training Program', text:'Participated in the Leadership Dairy Training Program organised by Youth Arise.', detail:'An opportunity to strengthen my understanding of leadership, responsibility and working with others.'}
   ];
   return <main className="inner-page achievements-page">
