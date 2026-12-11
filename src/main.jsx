@@ -229,7 +229,7 @@ function Journal() {
   const posts = [
     {date:'A NOTE ON LEADERSHIP',title:'Leadership begins with responsibility',text:'A title may create an opportunity to lead, but it is the work behind it that gives the role meaning. Listening carefully, communicating clearly and following through are habits I want to keep developing.'},
     {date:'TECHNOLOGY & SOCIETY',title:'Building technology with people in mind',text:'A useful digital project should do more than look good. It should make information easier to find, reduce friction and help people complete something that matters to them.'},
-    {date:'AFRICA & DEVELOPMENT',title:'Thinking about Africa’s future',text:'Conversations about development should include young people, practical ideas and a willingness to learn from evidence. I want to keep exploring how education, innovation and effective institutions can contribute.'}
+    {date:'AFRICA & DEVELOPMENT · AGENDA 2063',title:'The Africa We Want: a vision for 2063',text:'Inspired by the African Union’s Agenda 2063, I believe Africa’s future should be shaped by inclusive growth, stronger institutions, regional integration, peace and opportunities for every generation. The vision of “The Africa We Want” calls for more than ambition: it requires investment in education, science and technology, accountable leadership, sustainable development and meaningful youth participation. I want to keep learning about how young Africans can contribute to turning that shared vision into practical progress.'}
   ];
   return <main className="inner-page">
     <PageIntro number="07" label="NOTES & REFLECTIONS" title={<>Ideas I'm<br/><em>thinking about.</em></>} sub="Short reflections on leadership, technology, education and African development."/>
