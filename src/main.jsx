@@ -248,9 +248,9 @@ function Journal() {
 
 function Media() {
   const items = [
-    {src:'/IMG-20260825-WA0106.jpg',title:'Ideal Africa Challenge · 2026',desc:'A photograph associated with my participation in the challenge.'},
+    {src:'https://raw.githubusercontent.com/qwametwumasiagyemangduah-jpg/gospeltwumasi/main/IMG-20260825-WA0106.jpg',title:'Ideal Africa Challenge · 2026',desc:'A photograph associated with my participation in the challenge.'},
     {src:'/IMG-20260821-WA0001.jpg',title:'Project and programme moments',desc:'A photograph from my collection of project-related experiences.'},
-    {src:'/IMG-20260821-WA0006.jpg',title:'Research and collaboration',desc:'A photograph from my collection of learning and collaboration.'}
+    {src:'https://raw.githubusercontent.com/qwametwumasiagyemangduah-jpg/gospeltwumasi/main/IMG-20260821-WA0006.jpg',title:'Research and collaboration',desc:'A photograph from my collection of learning and collaboration.'}
   ];
   return <main className="inner-page">
     <PageIntro number="08" label="MEDIA & RECOGNITION" title={<>A visual record<br/><em>of the journey.</em></>} sub="Selected photographs and milestones from programmes, projects and learning experiences."/>
@@ -269,8 +269,8 @@ function Experience() {
     ['2026','Leadership Dairy Training Program','Participated in the programme organised by Youth Arise.']
   ];
   const photos = [
-    ['/IMG-20260825-WA0106.jpg','Ideal Africa Challenge · 2026','A photograph from my participation in the Ideal Africa Challenge, inspired by the African Union’s Agenda 2063.'],
-    ['/IMG-20260821-WA0006.jpg','Sankofa STEM Fellowship · Research','A photograph from my research and collaboration experience with Team Alpha.']
+    ['https://raw.githubusercontent.com/qwametwumasiagyemangduah-jpg/gospeltwumasi/main/IMG-20260825-WA0106.jpg','Ideal Africa Challenge · 2026','A photograph from my participation in the Ideal Africa Challenge, inspired by the African Union’s Agenda 2063.'],
+    ['https://raw.githubusercontent.com/qwametwumasiagyemangduah-jpg/gospeltwumasi/main/IMG-20260821-WA0006.jpg','Sankofa STEM Fellowship · Research','A photograph from my research and collaboration experience with Team Alpha.']
   ];
   return <main className="inner-page">
     <PageIntro number="02" label="EDUCATION, LEADERSHIP & EXPERIENCE" title={<>What I've learned<br/><em>by getting involved.</em></>} sub="My studies, practical skills, leadership roles, programmes and experiences in one place."/>
